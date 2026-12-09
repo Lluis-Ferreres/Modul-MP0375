@@ -21,7 +21,7 @@ Instal·lar compatibilitat i repositoris que solen aparèixer a Red Hat:
 Comoditat per utilitzar la shell, autocompletar al prompt mitjançant el tabulador:  
 `dnf install bash-completion -y`  
 Finalment, instal·lar kea:  
-`dnf install kea-dhcp`
+`dnf install kea`
 
 **Exemple de configuració**  
 `{ `  
